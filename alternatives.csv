@@ -1,0 +1,67 @@
+category,task,paid_option,alternative,url,access,free_scope,source_url
+Chat,Chat with hosted open models,Claude Pro,HuggingChat,https://huggingface.co/chat,hosted,Uses the free account’s inference credits.,https://aileak.zip/free#huggingchat
+Chat,Test prompts and structured outputs,ChatGPT Plus,Google AI Studio,https://aistudio.google.com,hosted,Included usage is limited by the provider.,https://aileak.zip/free#google-ai-studio
+Chat,Draft and revise everyday messages,ChatGPT Plus,Gemini,https://gemini.google.com,hosted,Included usage is limited by the provider.,https://aileak.zip/free#gemini
+Chat,Review a document in conversation,Claude Pro,Claude,https://claude.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#claude
+Chat,Brainstorm with Mistral models,Claude Pro,Le Chat,https://chat.mistral.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#le-chat
+Chat,Work through reasoning questions,Claude Pro,DeepSeek Chat,https://chat.deepseek.com,hosted,Included usage is limited by the provider.,https://aileak.zip/free#deepseek-chat
+Chat,Chat across languages,ChatGPT Plus,Qwen Chat,https://chat.qwen.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#qwen-chat
+Chat,Ask a general-purpose assistant,ChatGPT Plus,Microsoft Copilot,https://copilot.microsoft.com/,hosted,Included usage is limited by the provider.,https://aileak.zip/free#microsoft-copilot
+Chat,Ask questions in a private chat,ChatGPT Plus,DuckDuckGo AI Chat,https://duck.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#duckduckgo-ai-chat
+Chat,Compare anonymous model responses,ChatGPT Plus,Arena,https://arena.ai/,hosted,Included usage is limited by the provider.,https://aileak.zip/free#lm-arena
+Chat,Prototype low-latency LLM calls,Paid LLM API usage,Groq,https://groq.com,hosted,Included usage is limited by the provider.,https://aileak.zip/free#groq
+Chat,Route requests to free models,Paid LLM API usage,OpenRouter,https://openrouter.ai,hosted,Select a zero-price model or the free router.,https://aileak.zip/free#openrouter
+Chat,Try model endpoints before deployment,Paid LLM API usage,NVIDIA NIM,https://build.nvidia.com,hosted,Developer Program access for prototyping.,https://aileak.zip/free#nvidia-nim
+Chat,Serve model predictions from a Worker,Paid LLM API usage,Cloudflare Workers AI,https://developers.cloudflare.com/workers-ai/,hosted,Included usage is limited by the provider.,https://aileak.zip/free#cloudflare-workers-ai
+Chat,Measure token streaming speed,Paid LLM API usage,Cerebras Cloud,https://cloud.cerebras.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#cerebras-cloud
+Chat,Experiment with hosted inference,Paid LLM API usage,SambaNova Cloud,https://cloud.sambanova.ai,hosted,Choose the Free plan.,https://aileak.zip/free#sambanova-cloud
+Chat,Prototype a Mistral API integration,Paid LLM API usage,Mistral API,https://docs.mistral.ai,hosted,Use Free mode with its organization-level limits.,https://aileak.zip/free#mistral-ai-studio-docs
+Code,Edit code inside your editor,Cursor Pro,Continue,https://github.com/continuedev/continue,local,Connect a local model for free inference.,https://aileak.zip/free#continue
+Code,Delegate a multi-file edit,Cursor Pro,Cline,https://github.com/cline/cline,local,Connect a local model for free inference.,https://aileak.zip/free#cline
+Code,Pair-program in a terminal,Cursor Pro,Aider,https://github.com/Aider-AI/aider,local,Connect a local model for free inference.,https://aileak.zip/free#aider
+Code,Edit a selection with a local model,Cursor Pro,Zed,https://zed.dev,local,Connect a local model for free inference.,https://aileak.zip/free#zed
+Code,Serve inline code completions,GitHub Copilot Pro,Tabby,https://github.com/TabbyML/tabby,local,Connect a local model for free inference.,https://aileak.zip/free#tabby
+Code,Automate a development task,Cursor Pro,Goose,https://github.com/aaif-goose/goose,local,Connect a local model for free inference.,https://aileak.zip/free#goose
+Code,Work on a repository from the terminal,Cursor Pro,OpenAI Codex CLI,https://github.com/openai/codex,local,Use the local OSS provider with a downloaded model.,https://aileak.zip/free#openai-codex-cli
+Code,Run a coding session from the terminal,Cursor Pro,Google Antigravity CLI,https://antigravity.google/docs/cli/gcli-migration,hosted,Individual plan with usage limits.,https://aileak.zip/free#gemini-cli
+Code,Review pull requests for an eligible open-source project,Cursor Pro,Qodo for Open Source,https://www.qodo.ai/pricing/,hosted,Eligible open-source projects apply for approval.,https://aileak.zip/free#qodo
+Image,Build repeatable image workflows,Midjourney,ComfyUI,https://github.com/Comfy-Org/ComfyUI,local,Run compatible weights on your hardware.,https://aileak.zip/free#comfyui
+Image,Generate an image from a prompt,Midjourney,Fooocus,https://github.com/lllyasviel/Fooocus,local,Run compatible weights on your hardware.,https://aileak.zip/free#fooocus
+Image,Tune diffusion settings interactively,Midjourney,Forge,https://github.com/lllyasviel/stable-diffusion-webui-forge,local,Run compatible weights on your hardware.,https://aileak.zip/free#forge
+Image,Explore concept art variations,Midjourney,Leonardo,https://leonardo.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#leonardo
+Image,Generate designs with lettering,Midjourney,Ideogram,https://ideogram.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#ideogram
+Image,Illustrate a prompt in a browser,Midjourney,Bing Image Creator,https://www.bing.com/images/create,hosted,Included usage is limited by the provider.,https://aileak.zip/free#bing-image-creator
+Image,Create images with generative credits,Midjourney,Adobe Firefly,https://www.adobe.com/products/firefly.html,hosted,Included usage is limited by the provider.,https://aileak.zip/free#adobe-firefly
+Image,Find downloadable image-model weights,Midjourney,Civitai,https://civitai.com,local,Choose freely downloadable weights and run them locally.,https://aileak.zip/free#civitai
+Image,Iterate on visual concepts,Midjourney,Krea,https://www.krea.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#krea
+Image,Create a graphic for a personal project,Midjourney,Recraft,https://www.recraft.ai,hosted,Free images are public and have restricted usage rights.,https://aileak.zip/free#recraft
+Image,Generate images from an API,Midjourney,Pollinations,https://pollinations.ai,hosted,Use the rate-limited Classic API.,https://aileak.zip/free#pollinations
+Voice,Narrate a passage with a compact model,ElevenLabs Starter,Kokoro,https://github.com/hexgrad/kokoro,local,Run compatible weights on your hardware.,https://aileak.zip/free#kokoro
+Voice,Read text offline on modest hardware,ElevenLabs Starter,Piper,https://github.com/OHF-Voice/piper1-gpl,local,Run compatible weights on your hardware.,https://aileak.zip/free#piper
+Voice,Transfer an authorized speaker’s tone,ElevenLabs Starter,OpenVoice,https://github.com/myshell-ai/OpenVoice,local,Run compatible weights on your hardware.,https://aileak.zip/free#openvoice
+Voice,Synthesize speech from a reference clip,ElevenLabs Starter,F5-TTS,https://github.com/SWivid/F5-TTS,local,Run compatible weights on your hardware.,https://aileak.zip/free#f5-tts
+Voice,Generate conversational speech,ElevenLabs Starter,ChatTTS,https://github.com/2noise/ChatTTS,local,Run compatible weights on your hardware.,https://aileak.zip/free#chattts
+Voice,Prototype multilingual narration,ElevenLabs Starter,Fish Speech,https://github.com/fishaudio/fish-speech,local,Run compatible weights on your hardware.,https://aileak.zip/free#fish-speech
+Voice,Synthesize speech in multiple languages,ElevenLabs Starter,CosyVoice,https://github.com/QwenAudio/CosyVoice,local,Run compatible weights on your hardware.,https://aileak.zip/free#cosyvoice
+Voice,Listen to a web page,Speechify Premium,Microsoft Edge Read Aloud,https://support.microsoft.com/en-us/edge/use-immersive-reader-in-microsoft-edge,hosted,Browser playback of page text.,https://aileak.zip/free#edge-tts
+Voice,Preview a short voice-over,ElevenLabs Starter,ElevenLabs,https://elevenlabs.io,hosted,Free voice generation with plan-specific usage rights.,https://aileak.zip/free#elevenlabs
+Music,Generate a song from lyrics,Suno Pro,ACE-Step,https://github.com/ace-step/ACE-Step,local,Run compatible weights on your hardware.,https://aileak.zip/free#ace-step
+Music,Sketch a music cue with MusicGen,Suno Pro,AudioCraft,https://github.com/facebookresearch/audiocraft,local,Pretrained MusicGen weights have noncommercial terms.,https://aileak.zip/free#audiocraft
+Music,Generate an audio clip locally,Suno Pro,Stable Audio Tools,https://github.com/Stability-AI/stable-audio-tools,local,Run compatible weights on your hardware.,https://aileak.zip/free#stable-audio-tools
+Music,Turn lyrics into a full song,Suno Pro,YuE,https://github.com/multimodal-art-projection/YuE,local,Run compatible weights on your hardware.,https://aileak.zip/free#yue
+Music,Draft and extend a song online,Suno Pro,Udio,https://www.udio.com,hosted,Generation draws on free-account credits.,https://aileak.zip/free#udio
+Video,Animate a reference image,Runway Standard,LTX Video,https://github.com/Lightricks/LTX-Video,local,Run compatible weights on your hardware.,https://aileak.zip/free#ltx-video
+Video,Generate a short video from a prompt,Runway Standard,Wan,https://github.com/Wan-Video/Wan2.1,local,Run compatible weights on your hardware.,https://aileak.zip/free#wan
+Video,Experiment with text-to-video diffusion,Runway Standard,CogVideo,https://github.com/zai-org/CogVideo,local,Run compatible weights on your hardware.,https://aileak.zip/free#cogvideo
+Video,Extend a clip from a still image,Runway Standard,FramePack,https://github.com/lllyasviel/FramePack,local,Run compatible weights on your hardware.,https://aileak.zip/free#framepack
+Video,Render video on your own GPU,Runway Standard,HunyuanVideo,https://github.com/Tencent-Hunyuan/HunyuanVideo,local,Run compatible weights on your hardware.,https://aileak.zip/free#hunyuanvideo
+Video,Experiment with a video generation pipeline,Runway Standard,Open-Sora,https://github.com/hpcaitech/Open-Sora,local,Run compatible weights on your hardware.,https://aileak.zip/free#open-sora
+Video,Create a short motion study,Runway Standard,Mochi,https://github.com/genmoai/mochi,local,Run compatible weights on your hardware.,https://aileak.zip/free#mochi
+Writing,Proofread grammar and spelling,Grammarly Pro,LanguageTool,https://languagetool.org,hosted,Included usage is limited by the provider.,https://aileak.zip/free#languagetool
+Search,Run a private AI search interface,Perplexity Pro,Vane (formerly Perplexica),https://github.com/ItzCrazyKns/Vane,local,Self-host with local model inference.,https://aileak.zip/free#perplexica
+Search,Get a sourced answer on the web,Perplexity Pro,Perplexity,https://www.perplexity.ai,hosted,Included usage is limited by the provider.,https://aileak.zip/free#perplexity
+Search,Summarize web results with sources,Perplexity Pro,Brave Search,https://brave.com/search/,hosted,Included usage is limited by the provider.,https://aileak.zip/free#phind
+Search,Retrieve web results for an agent,Paid search API usage,You.com Web Search API,https://you.com/business/pricing,hosted,Use the free daily search allowance.,https://aileak.zip/free#you-com
+Notes,Organize documents in a local workspace,Notion Plus,AppFlowy,https://appflowy.com,local,Local workspace. Hosted AI has separate terms.,https://aileak.zip/free#appflowy
+Notes,Plan a project on a document and canvas,Notion Plus,AFFiNE,https://affine.pro,local,Docs and canvas are free locally. AI inference is separate.,https://aileak.zip/free#affine
+Notes,Connect notes in a local-first knowledge base,Notion Plus,Anytype,https://anytype.io,local,Local notes and links. Cloud storage has separate limits.,https://aileak.zip/free#anytype

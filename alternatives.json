@@ -1,0 +1,662 @@
+[
+  {
+    "category": "Chat",
+    "task": "Chat with hosted open models",
+    "paid_option": "Claude Pro",
+    "alternative": "HuggingChat",
+    "url": "https://huggingface.co/chat",
+    "access": "hosted",
+    "free_scope": "Uses the free account’s inference credits.",
+    "source_url": "https://aileak.zip/free#huggingchat"
+  },
+  {
+    "category": "Chat",
+    "task": "Test prompts and structured outputs",
+    "paid_option": "ChatGPT Plus",
+    "alternative": "Google AI Studio",
+    "url": "https://aistudio.google.com",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#google-ai-studio"
+  },
+  {
+    "category": "Chat",
+    "task": "Draft and revise everyday messages",
+    "paid_option": "ChatGPT Plus",
+    "alternative": "Gemini",
+    "url": "https://gemini.google.com",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#gemini"
+  },
+  {
+    "category": "Chat",
+    "task": "Review a document in conversation",
+    "paid_option": "Claude Pro",
+    "alternative": "Claude",
+    "url": "https://claude.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#claude"
+  },
+  {
+    "category": "Chat",
+    "task": "Brainstorm with Mistral models",
+    "paid_option": "Claude Pro",
+    "alternative": "Le Chat",
+    "url": "https://chat.mistral.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#le-chat"
+  },
+  {
+    "category": "Chat",
+    "task": "Work through reasoning questions",
+    "paid_option": "Claude Pro",
+    "alternative": "DeepSeek Chat",
+    "url": "https://chat.deepseek.com",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#deepseek-chat"
+  },
+  {
+    "category": "Chat",
+    "task": "Chat across languages",
+    "paid_option": "ChatGPT Plus",
+    "alternative": "Qwen Chat",
+    "url": "https://chat.qwen.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#qwen-chat"
+  },
+  {
+    "category": "Chat",
+    "task": "Ask a general-purpose assistant",
+    "paid_option": "ChatGPT Plus",
+    "alternative": "Microsoft Copilot",
+    "url": "https://copilot.microsoft.com/",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#microsoft-copilot"
+  },
+  {
+    "category": "Chat",
+    "task": "Ask questions in a private chat",
+    "paid_option": "ChatGPT Plus",
+    "alternative": "DuckDuckGo AI Chat",
+    "url": "https://duck.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#duckduckgo-ai-chat"
+  },
+  {
+    "category": "Chat",
+    "task": "Compare anonymous model responses",
+    "paid_option": "ChatGPT Plus",
+    "alternative": "Arena",
+    "url": "https://arena.ai/",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#lm-arena"
+  },
+  {
+    "category": "Chat",
+    "task": "Prototype low-latency LLM calls",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "Groq",
+    "url": "https://groq.com",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#groq"
+  },
+  {
+    "category": "Chat",
+    "task": "Route requests to free models",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "OpenRouter",
+    "url": "https://openrouter.ai",
+    "access": "hosted",
+    "free_scope": "Select a zero-price model or the free router.",
+    "source_url": "https://aileak.zip/free#openrouter"
+  },
+  {
+    "category": "Chat",
+    "task": "Try model endpoints before deployment",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "NVIDIA NIM",
+    "url": "https://build.nvidia.com",
+    "access": "hosted",
+    "free_scope": "Developer Program access for prototyping.",
+    "source_url": "https://aileak.zip/free#nvidia-nim"
+  },
+  {
+    "category": "Chat",
+    "task": "Serve model predictions from a Worker",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "Cloudflare Workers AI",
+    "url": "https://developers.cloudflare.com/workers-ai/",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#cloudflare-workers-ai"
+  },
+  {
+    "category": "Chat",
+    "task": "Measure token streaming speed",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "Cerebras Cloud",
+    "url": "https://cloud.cerebras.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#cerebras-cloud"
+  },
+  {
+    "category": "Chat",
+    "task": "Experiment with hosted inference",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "SambaNova Cloud",
+    "url": "https://cloud.sambanova.ai",
+    "access": "hosted",
+    "free_scope": "Choose the Free plan.",
+    "source_url": "https://aileak.zip/free#sambanova-cloud"
+  },
+  {
+    "category": "Chat",
+    "task": "Prototype a Mistral API integration",
+    "paid_option": "Paid LLM API usage",
+    "alternative": "Mistral API",
+    "url": "https://docs.mistral.ai",
+    "access": "hosted",
+    "free_scope": "Use Free mode with its organization-level limits.",
+    "source_url": "https://aileak.zip/free#mistral-ai-studio-docs"
+  },
+  {
+    "category": "Code",
+    "task": "Edit code inside your editor",
+    "paid_option": "Cursor Pro",
+    "alternative": "Continue",
+    "url": "https://github.com/continuedev/continue",
+    "access": "local",
+    "free_scope": "Connect a local model for free inference.",
+    "source_url": "https://aileak.zip/free#continue"
+  },
+  {
+    "category": "Code",
+    "task": "Delegate a multi-file edit",
+    "paid_option": "Cursor Pro",
+    "alternative": "Cline",
+    "url": "https://github.com/cline/cline",
+    "access": "local",
+    "free_scope": "Connect a local model for free inference.",
+    "source_url": "https://aileak.zip/free#cline"
+  },
+  {
+    "category": "Code",
+    "task": "Pair-program in a terminal",
+    "paid_option": "Cursor Pro",
+    "alternative": "Aider",
+    "url": "https://github.com/Aider-AI/aider",
+    "access": "local",
+    "free_scope": "Connect a local model for free inference.",
+    "source_url": "https://aileak.zip/free#aider"
+  },
+  {
+    "category": "Code",
+    "task": "Edit a selection with a local model",
+    "paid_option": "Cursor Pro",
+    "alternative": "Zed",
+    "url": "https://zed.dev",
+    "access": "local",
+    "free_scope": "Connect a local model for free inference.",
+    "source_url": "https://aileak.zip/free#zed"
+  },
+  {
+    "category": "Code",
+    "task": "Serve inline code completions",
+    "paid_option": "GitHub Copilot Pro",
+    "alternative": "Tabby",
+    "url": "https://github.com/TabbyML/tabby",
+    "access": "local",
+    "free_scope": "Connect a local model for free inference.",
+    "source_url": "https://aileak.zip/free#tabby"
+  },
+  {
+    "category": "Code",
+    "task": "Automate a development task",
+    "paid_option": "Cursor Pro",
+    "alternative": "Goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "access": "local",
+    "free_scope": "Connect a local model for free inference.",
+    "source_url": "https://aileak.zip/free#goose"
+  },
+  {
+    "category": "Code",
+    "task": "Work on a repository from the terminal",
+    "paid_option": "Cursor Pro",
+    "alternative": "OpenAI Codex CLI",
+    "url": "https://github.com/openai/codex",
+    "access": "local",
+    "free_scope": "Use the local OSS provider with a downloaded model.",
+    "source_url": "https://aileak.zip/free#openai-codex-cli"
+  },
+  {
+    "category": "Code",
+    "task": "Run a coding session from the terminal",
+    "paid_option": "Cursor Pro",
+    "alternative": "Google Antigravity CLI",
+    "url": "https://antigravity.google/docs/cli/gcli-migration",
+    "access": "hosted",
+    "free_scope": "Individual plan with usage limits.",
+    "source_url": "https://aileak.zip/free#gemini-cli"
+  },
+  {
+    "category": "Code",
+    "task": "Review pull requests for an eligible open-source project",
+    "paid_option": "Cursor Pro",
+    "alternative": "Qodo for Open Source",
+    "url": "https://www.qodo.ai/pricing/",
+    "access": "hosted",
+    "free_scope": "Eligible open-source projects apply for approval.",
+    "source_url": "https://aileak.zip/free#qodo"
+  },
+  {
+    "category": "Image",
+    "task": "Build repeatable image workflows",
+    "paid_option": "Midjourney",
+    "alternative": "ComfyUI",
+    "url": "https://github.com/Comfy-Org/ComfyUI",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#comfyui"
+  },
+  {
+    "category": "Image",
+    "task": "Generate an image from a prompt",
+    "paid_option": "Midjourney",
+    "alternative": "Fooocus",
+    "url": "https://github.com/lllyasviel/Fooocus",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#fooocus"
+  },
+  {
+    "category": "Image",
+    "task": "Tune diffusion settings interactively",
+    "paid_option": "Midjourney",
+    "alternative": "Forge",
+    "url": "https://github.com/lllyasviel/stable-diffusion-webui-forge",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#forge"
+  },
+  {
+    "category": "Image",
+    "task": "Explore concept art variations",
+    "paid_option": "Midjourney",
+    "alternative": "Leonardo",
+    "url": "https://leonardo.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#leonardo"
+  },
+  {
+    "category": "Image",
+    "task": "Generate designs with lettering",
+    "paid_option": "Midjourney",
+    "alternative": "Ideogram",
+    "url": "https://ideogram.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#ideogram"
+  },
+  {
+    "category": "Image",
+    "task": "Illustrate a prompt in a browser",
+    "paid_option": "Midjourney",
+    "alternative": "Bing Image Creator",
+    "url": "https://www.bing.com/images/create",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#bing-image-creator"
+  },
+  {
+    "category": "Image",
+    "task": "Create images with generative credits",
+    "paid_option": "Midjourney",
+    "alternative": "Adobe Firefly",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#adobe-firefly"
+  },
+  {
+    "category": "Image",
+    "task": "Find downloadable image-model weights",
+    "paid_option": "Midjourney",
+    "alternative": "Civitai",
+    "url": "https://civitai.com",
+    "access": "local",
+    "free_scope": "Choose freely downloadable weights and run them locally.",
+    "source_url": "https://aileak.zip/free#civitai"
+  },
+  {
+    "category": "Image",
+    "task": "Iterate on visual concepts",
+    "paid_option": "Midjourney",
+    "alternative": "Krea",
+    "url": "https://www.krea.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#krea"
+  },
+  {
+    "category": "Image",
+    "task": "Create a graphic for a personal project",
+    "paid_option": "Midjourney",
+    "alternative": "Recraft",
+    "url": "https://www.recraft.ai",
+    "access": "hosted",
+    "free_scope": "Free images are public and have restricted usage rights.",
+    "source_url": "https://aileak.zip/free#recraft"
+  },
+  {
+    "category": "Image",
+    "task": "Generate images from an API",
+    "paid_option": "Midjourney",
+    "alternative": "Pollinations",
+    "url": "https://pollinations.ai",
+    "access": "hosted",
+    "free_scope": "Use the rate-limited Classic API.",
+    "source_url": "https://aileak.zip/free#pollinations"
+  },
+  {
+    "category": "Voice",
+    "task": "Narrate a passage with a compact model",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "Kokoro",
+    "url": "https://github.com/hexgrad/kokoro",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#kokoro"
+  },
+  {
+    "category": "Voice",
+    "task": "Read text offline on modest hardware",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "Piper",
+    "url": "https://github.com/OHF-Voice/piper1-gpl",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#piper"
+  },
+  {
+    "category": "Voice",
+    "task": "Transfer an authorized speaker’s tone",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "OpenVoice",
+    "url": "https://github.com/myshell-ai/OpenVoice",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#openvoice"
+  },
+  {
+    "category": "Voice",
+    "task": "Synthesize speech from a reference clip",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "F5-TTS",
+    "url": "https://github.com/SWivid/F5-TTS",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#f5-tts"
+  },
+  {
+    "category": "Voice",
+    "task": "Generate conversational speech",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "ChatTTS",
+    "url": "https://github.com/2noise/ChatTTS",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#chattts"
+  },
+  {
+    "category": "Voice",
+    "task": "Prototype multilingual narration",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "Fish Speech",
+    "url": "https://github.com/fishaudio/fish-speech",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#fish-speech"
+  },
+  {
+    "category": "Voice",
+    "task": "Synthesize speech in multiple languages",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "CosyVoice",
+    "url": "https://github.com/QwenAudio/CosyVoice",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#cosyvoice"
+  },
+  {
+    "category": "Voice",
+    "task": "Listen to a web page",
+    "paid_option": "Speechify Premium",
+    "alternative": "Microsoft Edge Read Aloud",
+    "url": "https://support.microsoft.com/en-us/edge/use-immersive-reader-in-microsoft-edge",
+    "access": "hosted",
+    "free_scope": "Browser playback of page text.",
+    "source_url": "https://aileak.zip/free#edge-tts"
+  },
+  {
+    "category": "Voice",
+    "task": "Preview a short voice-over",
+    "paid_option": "ElevenLabs Starter",
+    "alternative": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "access": "hosted",
+    "free_scope": "Free voice generation with plan-specific usage rights.",
+    "source_url": "https://aileak.zip/free#elevenlabs"
+  },
+  {
+    "category": "Music",
+    "task": "Generate a song from lyrics",
+    "paid_option": "Suno Pro",
+    "alternative": "ACE-Step",
+    "url": "https://github.com/ace-step/ACE-Step",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#ace-step"
+  },
+  {
+    "category": "Music",
+    "task": "Sketch a music cue with MusicGen",
+    "paid_option": "Suno Pro",
+    "alternative": "AudioCraft",
+    "url": "https://github.com/facebookresearch/audiocraft",
+    "access": "local",
+    "free_scope": "Pretrained MusicGen weights have noncommercial terms.",
+    "source_url": "https://aileak.zip/free#audiocraft"
+  },
+  {
+    "category": "Music",
+    "task": "Generate an audio clip locally",
+    "paid_option": "Suno Pro",
+    "alternative": "Stable Audio Tools",
+    "url": "https://github.com/Stability-AI/stable-audio-tools",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#stable-audio-tools"
+  },
+  {
+    "category": "Music",
+    "task": "Turn lyrics into a full song",
+    "paid_option": "Suno Pro",
+    "alternative": "YuE",
+    "url": "https://github.com/multimodal-art-projection/YuE",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#yue"
+  },
+  {
+    "category": "Music",
+    "task": "Draft and extend a song online",
+    "paid_option": "Suno Pro",
+    "alternative": "Udio",
+    "url": "https://www.udio.com",
+    "access": "hosted",
+    "free_scope": "Generation draws on free-account credits.",
+    "source_url": "https://aileak.zip/free#udio"
+  },
+  {
+    "category": "Video",
+    "task": "Animate a reference image",
+    "paid_option": "Runway Standard",
+    "alternative": "LTX Video",
+    "url": "https://github.com/Lightricks/LTX-Video",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#ltx-video"
+  },
+  {
+    "category": "Video",
+    "task": "Generate a short video from a prompt",
+    "paid_option": "Runway Standard",
+    "alternative": "Wan",
+    "url": "https://github.com/Wan-Video/Wan2.1",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#wan"
+  },
+  {
+    "category": "Video",
+    "task": "Experiment with text-to-video diffusion",
+    "paid_option": "Runway Standard",
+    "alternative": "CogVideo",
+    "url": "https://github.com/zai-org/CogVideo",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#cogvideo"
+  },
+  {
+    "category": "Video",
+    "task": "Extend a clip from a still image",
+    "paid_option": "Runway Standard",
+    "alternative": "FramePack",
+    "url": "https://github.com/lllyasviel/FramePack",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#framepack"
+  },
+  {
+    "category": "Video",
+    "task": "Render video on your own GPU",
+    "paid_option": "Runway Standard",
+    "alternative": "HunyuanVideo",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#hunyuanvideo"
+  },
+  {
+    "category": "Video",
+    "task": "Experiment with a video generation pipeline",
+    "paid_option": "Runway Standard",
+    "alternative": "Open-Sora",
+    "url": "https://github.com/hpcaitech/Open-Sora",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#open-sora"
+  },
+  {
+    "category": "Video",
+    "task": "Create a short motion study",
+    "paid_option": "Runway Standard",
+    "alternative": "Mochi",
+    "url": "https://github.com/genmoai/mochi",
+    "access": "local",
+    "free_scope": "Run compatible weights on your hardware.",
+    "source_url": "https://aileak.zip/free#mochi"
+  },
+  {
+    "category": "Writing",
+    "task": "Proofread grammar and spelling",
+    "paid_option": "Grammarly Pro",
+    "alternative": "LanguageTool",
+    "url": "https://languagetool.org",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#languagetool"
+  },
+  {
+    "category": "Search",
+    "task": "Run a private AI search interface",
+    "paid_option": "Perplexity Pro",
+    "alternative": "Vane (formerly Perplexica)",
+    "url": "https://github.com/ItzCrazyKns/Vane",
+    "access": "local",
+    "free_scope": "Self-host with local model inference.",
+    "source_url": "https://aileak.zip/free#perplexica"
+  },
+  {
+    "category": "Search",
+    "task": "Get a sourced answer on the web",
+    "paid_option": "Perplexity Pro",
+    "alternative": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#perplexity"
+  },
+  {
+    "category": "Search",
+    "task": "Summarize web results with sources",
+    "paid_option": "Perplexity Pro",
+    "alternative": "Brave Search",
+    "url": "https://brave.com/search/",
+    "access": "hosted",
+    "free_scope": "Included usage is limited by the provider.",
+    "source_url": "https://aileak.zip/free#phind"
+  },
+  {
+    "category": "Search",
+    "task": "Retrieve web results for an agent",
+    "paid_option": "Paid search API usage",
+    "alternative": "You.com Web Search API",
+    "url": "https://you.com/business/pricing",
+    "access": "hosted",
+    "free_scope": "Use the free daily search allowance.",
+    "source_url": "https://aileak.zip/free#you-com"
+  },
+  {
+    "category": "Notes",
+    "task": "Organize documents in a local workspace",
+    "paid_option": "Notion Plus",
+    "alternative": "AppFlowy",
+    "url": "https://appflowy.com",
+    "access": "local",
+    "free_scope": "Local workspace. Hosted AI has separate terms.",
+    "source_url": "https://aileak.zip/free#appflowy"
+  },
+  {
+    "category": "Notes",
+    "task": "Plan a project on a document and canvas",
+    "paid_option": "Notion Plus",
+    "alternative": "AFFiNE",
+    "url": "https://affine.pro",
+    "access": "local",
+    "free_scope": "Docs and canvas are free locally. AI inference is separate.",
+    "source_url": "https://aileak.zip/free#affine"
+  },
+  {
+    "category": "Notes",
+    "task": "Connect notes in a local-first knowledge base",
+    "paid_option": "Notion Plus",
+    "alternative": "Anytype",
+    "url": "https://anytype.io",
+    "access": "local",
+    "free_scope": "Local notes and links. Cloud storage has separate limits.",
+    "source_url": "https://aileak.zip/free#anytype"
+  }
+]
